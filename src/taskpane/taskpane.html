@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Document Editor</title>
+  <link rel="stylesheet" href="taskpane.css"/>
+  <script src="https://appsforoffice.microsoft.com/lib/1/hosted/office.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🤖 AI Editor</h1>
+      <p class="subtitle">Select text and choose an action</p>
+    </header>
+    
+    <main>
+      <section class="actions">
+        <button id="btn-rewrite" class="action-btn primary">
+          <span class="icon">✨</span>
+          <span class="label">Rewrite</span>
+          <span class="desc">Improve clarity & flow</span>
+        </button>
+        
+        <button id="btn-grammar" class="action-btn">
+          <span class="icon">🔧</span>
+          <span class="label">Fix Grammar</span>
+          <span class="desc">Correct errors</span>
+        </button>
+        
+        <button id="btn-summarize" class="action-btn">
+          <span class="icon">📝</span>
+          <span class="label">Summarize</span>
+          <span class="desc">Condense content</span>
+        </button>
+        
+        <button id="btn-expand" class="action-btn">
+          <span class="icon">📖</span>
+          <span class="label">Expand</span>
+          <span class="desc">Add more detail</span>
+        </button>
+        
+        <div class="tone-section">
+          <label>Change Tone:</label>
+          <div class="tone-buttons">
+            <button id="btn-formal" class="tone-btn">Formal</button>
+            <button id="btn-casual" class="tone-btn">Casual</button>
+            <button id="btn-professional" class="tone-btn">Professional</button>
+          </div>
+        </div>
+      </section>
+      
+      <section class="custom-prompt">
+        <label for="custom-input">Custom instruction:</label>
+        <textarea id="custom-input" placeholder="e.g., Make this more persuasive..."></textarea>
+        <button id="btn-custom" class="action-btn">Apply Custom</button>
+      </section>
+      
+      <section id="status" class="status hidden">
+        <div class="spinner"></div>
+        <span id="status-text">Processing...</span>
+      </section>
+      
+      <section id="preview" class="preview hidden">
+        <h3>Preview</h3>
+        <div id="preview-content"></div>
+        <div class="preview-actions">
+          <button id="btn-accept" class="accept-btn">✓ Accept</button>
+          <button id="btn-reject" class="reject-btn">✗ Reject</button>
+        </div>
+      </section>
+    </main>
+    
+    <footer>
+      <p>Powered by AI • <a href="#" id="settings-link">Settings</a></p>
+    </footer>
+  </div>
+  
+  <script src="taskpane.js"></script>
+</body>
+</html>

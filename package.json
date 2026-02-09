@@ -1,0 +1,35 @@
+{
+  "name": "word-ai-plugin-poc",
+  "version": "0.1.0",
+  "description": "POC: Microsoft Word Add-in with AI capabilities",
+  "main": "src/taskpane/taskpane.ts",
+  "scripts": {
+    "dev": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "sideload": "office-addin-debugging start manifest.xml",
+    "stop": "office-addin-debugging stop manifest.xml",
+    "validate": "office-addin-manifest validate manifest.xml",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@microsoft/office-js": "^1.1.0",
+    "openai": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/office-js": "^1.0.0",
+    "css-loader": "^6.8.0",
+    "html-webpack-plugin": "^5.5.0",
+    "office-addin-debugging": "^5.0.0",
+    "office-addin-dev-certs": "^1.11.0",
+    "office-addin-manifest": "^1.12.0",
+    "style-loader": "^3.3.0",
+    "ts-loader": "^9.4.0",
+    "typescript": "^5.0.0",
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.0",
+    "webpack-dev-server": "^4.15.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
